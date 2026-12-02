@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="Dx5-TSvptkGn60B-hIsh" name="UC11 Catat Pengembalian Peralatan">
-        <mxGraphModel dx="1407" dy="1029" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1123" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -94,7 +94,7 @@
                         <mxPoint x="386" y="280" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="Lpxn42TGzr1aNZRcHk2j-57" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="3. menampilkan pesan peminjaman&lt;br&gt;bukan berstatus Dipinjam;&lt;br&gt;pengembalian tidak dilanjutkan">
+                <mxCell id="Lpxn42TGzr1aNZRcHk2j-57" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="3. menampilkan pesan peminjaman&lt;br&gt;bukan berstatus Dipinjam;&lt;br&gt;pengembalian tidak dilanjutkan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="374" y="420" as="sourcePoint"/>
                         <mxPoint x="130" y="420" as="targetPoint"/>
@@ -142,7 +142,7 @@
                         <mxPoint x="386" y="955" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="Lpxn42TGzr1aNZRcHk2j-65" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="8. menampilkan konfirmasi&lt;br&gt;pengembalian tercatat dan&lt;br&gt;peminjaman berstatus Selesai">
+                <mxCell id="Lpxn42TGzr1aNZRcHk2j-65" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="8. menampilkan konfirmasi&lt;br&gt;pengembalian tercatat dan&lt;br&gt;peminjaman berstatus Selesai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="374" y="1020" as="sourcePoint"/>
                         <mxPoint x="130" y="1020" as="targetPoint"/>

@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="1qo4Y7vFeiPvXv_xK7RW" name="SIA Input Nilai sampai Lihat KHS">
-        <mxGraphModel dx="1224" dy="895" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="995" dy="728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -70,7 +70,7 @@
                         <mxPoint x="334" y="170" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="2. menampilkan daftar mata kuliah&lt;br&gt;yang diampu">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="2. menampilkan daftar mata kuliah&lt;br&gt;yang diampu">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="334" y="235" as="sourcePoint"/>
                         <mxPoint x="110" y="235" as="targetPoint"/>
@@ -82,7 +82,7 @@
                         <mxPoint x="334" y="300" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-24" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="4. menampilkan formulir&lt;br&gt;input nilai">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-24" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="4. menampilkan formulir&lt;br&gt;input nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="334" y="365" as="sourcePoint"/>
                         <mxPoint x="110" y="365" as="targetPoint"/>
@@ -118,19 +118,19 @@
                         <mxPoint x="346" y="660" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="8. menampilkan konfirmasi&lt;br&gt;penyimpanan nilai">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="8. menampilkan konfirmasi&lt;br&gt;penyimpanan nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="334" y="720" as="sourcePoint"/>
                         <mxPoint x="110" y="720" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="menampilkan pesan nilai di luar&lt;br&gt;rentang yang sah; nilai tidak&lt;br&gt;disimpan">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="menampilkan pesan nilai di luar&lt;br&gt;rentang yang sah; nilai tidak&lt;br&gt;disimpan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="334" y="820" as="sourcePoint"/>
                         <mxPoint x="110" y="820" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="9. memeriksa dan mengesahkan nilai">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="9. memeriksa dan mengesahkan nilai">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="820" y="910" as="sourcePoint"/>
                         <mxPoint x="346" y="910" as="targetPoint"/>
@@ -148,31 +148,31 @@
                         <mxPoint x="346" y="1010" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="11. mengirim pemberitahuan hasil studi">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;" value="11. mengirim pemberitahuan hasil studi">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="346" y="1090" as="sourcePoint"/>
                         <mxPoint x="1040" y="1090" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="12. membuka fungsi Lihat KHS">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="12. membuka fungsi Lihat KHS">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1040" y="1170" as="sourcePoint"/>
                         <mxPoint x="346" y="1170" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-37" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="13. menampilkan daftar semester&lt;br&gt;yang sudah dipublikasikan">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-37" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;" value="13. menampilkan daftar semester&lt;br&gt;yang sudah dipublikasikan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="346" y="1240" as="sourcePoint"/>
                         <mxPoint x="1040" y="1240" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="14. memilih semester">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endFill=0;dashed=1;" value="14. memilih semester">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1040" y="1310" as="sourcePoint"/>
                         <mxPoint x="346" y="1310" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="15. mengambil nilai semester&lt;br&gt;yang dipilih">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-39" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;" value="15. mengambil nilai semester&lt;br&gt;yang dipilih">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="346" y="1380" as="sourcePoint"/>
                         <mxPoint x="594" y="1380" as="targetPoint"/>
@@ -184,7 +184,7 @@
                         <mxPoint x="346" y="1410" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="VRPU46m6EPbSJ06bwW95-41" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;" value="16. menampilkan KHS berisi daftar mata kuliah,&lt;br&gt;nilai, dan indeks prestasi semester">
+                <mxCell id="VRPU46m6EPbSJ06bwW95-41" edge="1" parent="1" style="html=1;verticalAlign=bottom;fontSize=11;fontColor=#1a1a1a;strokeColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=0;" value="16. menampilkan KHS berisi daftar mata kuliah,&lt;br&gt;nilai, dan indeks prestasi semester">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="346" y="1510" as="sourcePoint"/>
                         <mxPoint x="1040" y="1510" as="targetPoint"/>
