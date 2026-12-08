@@ -23,6 +23,8 @@
     Pertemuan 6 - Activity Diagram
     Assesment
     pertemuan 7 - SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
+    pertemuan 8 - CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
+
 - ⚡ Fun fact **My code has two modes: works and why.**
 
 <h3 align="left">Connect with me:</h3>
